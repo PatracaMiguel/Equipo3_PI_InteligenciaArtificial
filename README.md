@@ -7,19 +7,19 @@
 
 ---
 
-## 👥 Integrantes del Equipo
+## Integrantes del Equipo
 
 | Nombre Completo | Matrícula | Rol / Aportación |
 | :--- | :--- | :--- |
-| Integrante 1 | zSXXXXXXXX | Modelado y Algoritmos (HC, SA, AG) |
-| Integrante 2 | zSXXXXXXXX | CSP (Módulo 10) y Clasificación (Módulo 11) |
-| Integrante 3 | zSXXXXXXXX | Agrupamiento K-Medias (Módulo 12) y Documentación |
-
-*(Nota: Reemplazar con los nombres y matrículas oficiales de los integrantes del equipo)*
+| Miguel Angel Patraca Lagunes | zS23017349 | Líder técnico: administración del repositorio, integración del menú principal (`App`) y Hill Climbing |
+| Nicole Paris Barradas Antonio | zS23017371 | Modelado del escenario y función de costo (Módulo 1) y comparación global de resultados (Módulo 9) |
+| Diana Elisa Santos Cobaxin | zS23017370 | Algoritmo Genético (Módulos 7 y 8) y CSP (Módulo 10) |
+| Salvador Martinez Jimenez | zS23017376 | Simulated Annealing (Módulos 5 y 6) y Clasificación con Discriminante Lineal (Módulo 11) |
+| Rogelio Rojas Santos | zS23017358 | Agrupamiento K-Medias (Módulo 12), pruebas y documentación final |
 
 ---
 
-## 📖 Descripción del Proyecto
+## Descripción del Proyecto
 
 El proyecto implementa un sistema inteligente integral para optimizar la distribución de tiempos de semáforos en una intersección con dos sentidos de circulación (**Norte-Sur** y **Este-Oeste**), combinando:
 1. **Búsqueda heurística y estocástica:** Hill Climbing, Simulated Annealing y Algoritmo Genético para minimizar los tiempos de espera vehicular.
@@ -29,7 +29,7 @@ El proyecto implementa un sistema inteligente integral para optimizar la distrib
 
 ---
 
-## 🏗️ Estructura del Repositorio
+## Estructura del Repositorio
 
 El repositorio se encuentra organizado de acuerdo con los lineamientos de la rúbrica oficial:
 
@@ -58,7 +58,7 @@ El repositorio se encuentra organizado de acuerdo con los lineamientos de la rú
 
 ---
 
-## 🧩 Descripción de Módulos Implementados
+## Descripción de Módulos Implementados
 
 ### Módulo 1: Inicialización y Datos del Escenario
 * Modela la intersección con parámetros base: vehículos Norte-Sur ($40$), Este-Oeste ($30$), ciclo total de $120$ segundos y función de costo basada en tiempos de espera.
@@ -97,7 +97,7 @@ El repositorio se encuentra organizado de acuerdo con los lineamientos de la rú
 
 ---
 
-## 🚀 Instrucciones de Compilación y Ejecución
+## Instrucciones de Compilación y Ejecución
 
 ### Prerrequisitos
 * Tener instalado el **Java Development Kit (JDK 8 o superior)**.

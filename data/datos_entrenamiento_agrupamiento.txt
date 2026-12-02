@@ -1,0 +1,65 @@
+Proyecto Integrador - Inteligencia Artificial (Equipo 3)
+Sistema Inteligente de Control de Semáforos
+
+============================================================
+1. DATOS DE ENTRENAMIENTO
+   Módulo 11: Clasificación con Discriminante Lineal
+============================================================
+Atributo: tiempo promedio de espera vehicular (segundos)
+Clases: Trafico_Fluido y Trafico_Congestionado
+Total: 20 muestras (10 por clase)
+
+tiempo_espera_segundos,clase
+12.5,Trafico_Fluido
+14.0,Trafico_Fluido
+9.8,Trafico_Fluido
+16.2,Trafico_Fluido
+11.0,Trafico_Fluido
+18.5,Trafico_Fluido
+13.2,Trafico_Fluido
+15.8,Trafico_Fluido
+10.5,Trafico_Fluido
+17.0,Trafico_Fluido
+42.0,Trafico_Congestionado
+55.4,Trafico_Congestionado
+48.2,Trafico_Congestionado
+60.1,Trafico_Congestionado
+38.5,Trafico_Congestionado
+52.0,Trafico_Congestionado
+46.8,Trafico_Congestionado
+58.3,Trafico_Congestionado
+44.1,Trafico_Congestionado
+63.5,Trafico_Congestionado
+
+============================================================
+2. DATOS DE AGRUPAMIENTO
+   Módulo 12: Agrupamiento con K-Medias
+============================================================
+Atributo: vehículos por ciclo del semáforo
+Total: 24 mediciones (sin etiqueta de clase)
+
+id_medicion,vehiculos_por_ciclo
+1,18
+2,22
+3,15
+4,25
+5,19
+6,21
+7,45
+8,52
+9,48
+10,50
+11,43
+12,55
+13,82
+14,90
+15,85
+16,95
+17,88
+18,92
+19,20
+20,49
+21,87
+22,24
+23,53
+24,91

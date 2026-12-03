@@ -39,10 +39,6 @@ El repositorio se encuentra organizado de acuerdo con los lineamientos de la rú
 │   └── datos_agrupamiento.csv           # 24 mediciones vehiculares para K-Medias
 ├── docs/                                 # Documentación final
 │   └── Equipo3_ProyectoIntregrador_02.pdf # Documento final del proyecto
-├── resultados/                           # Salidas generadas por los algoritmos
-│   ├── hill_climbing.txt
-│   ├── simulated_annealing.txt
-│   └── algoritmo_genetico.txt
 ├── src/                                  # Código fuente en Java
 │   ├── AlgoritmoGenetico.java            # Módulos 7-8: Algoritmo Genético
 │   ├── App.java                          # Menú principal integrado (Módulos 1 al 12)

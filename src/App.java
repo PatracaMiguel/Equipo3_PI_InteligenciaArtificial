@@ -76,6 +76,10 @@ public class App {
                     System.out.println("1. k = 3 (Tráfico Ligero, Moderado, Saturado)");
                     System.out.println("2. k = 2 (Tráfico Aceptable, Congestionado)");
                     System.out.print("Opción: ");
+                    while (!entrada.hasNextInt()) {
+                        System.out.print("Entrada inválida. Ingrese un número correcto: ");
+                        entrada.next();
+                    }
                     int optK = entrada.nextInt();
                     if (optK == 2) {
                         KMedias.ejecutarConK(2);

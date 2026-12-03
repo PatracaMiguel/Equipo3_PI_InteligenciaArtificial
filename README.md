@@ -35,10 +35,11 @@ El repositorio se encuentra organizado de acuerdo con los lineamientos de la rú
 
 ```text
 ├── data/                                 # Datos de entrenamiento y agrupamiento
-│   ├── entrenamiento_discriminante.csv   # 20 muestras (10 por clase) para Discriminante Lineal
-│   └── datos_agrupamiento.csv           # 24 mediciones vehiculares para K-Medias
+│   ├── datos_agrupamiento.csv            # 24 mediciones vehiculares para K-Medias
+│   ├── datos_entrenamiento_agrupamiento.txt # Resumen de datos de entrenamiento y agrupamiento
+│   └── entrenamiento_discriminante.csv   # 20 muestras (10 por clase) para Discriminante Lineal
 ├── docs/                                 # Documentación final
-│   └── Equipo3_ProyectoIntregrador_02.pdf # Documento final del proyecto
+│   └── Equipo3_PI_InteligenciaArtificial.pdf # Documento final del proyecto
 ├── src/                                  # Código fuente en Java
 │   ├── AlgoritmoGenetico.java            # Módulos 7-8: Algoritmo Genético
 │   ├── App.java                          # Menú principal integrado (Módulos 1 al 12)
